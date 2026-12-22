@@ -1,0 +1,29 @@
+{
+  "name": "tailgate-garden",
+  "version": "1.0.0",
+  "description": "Tailgate Garden • 车尾花园，一款离线运行的 Three.js 车尾射击游戏",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs && node deck.mjs",
+    "build:dev": "node build.mjs --dev",
+    "build:raw": "node build.mjs --original",
+    "optimize": "node build.mjs --original && node pack.mjs && npm run build",
+    "test": "npm run build && node verify.mjs release test",
+    "test:audio": "node check-loops.mjs",
+    "test:tour": "npm run build:dev && node journey.mjs",
+    "test:radio": "node radio-test.mjs release",
+    "assets": "node index-assets.mjs",
+    "trailer:still": "node cinema/roll.mjs proof home:33 reply=1 w=1280 n=12 fps=60 to=review/glance",
+    "viewer": "node build-viewer.mjs"
+  },
+  "devDependencies": {
+    "three": "0.186.1",
+    "esbuild": "0.28.1",
+    "playwright-core": "1.64.1"
+  }
+}

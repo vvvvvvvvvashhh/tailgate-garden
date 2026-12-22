@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src data: blob:; connect-src blob: data:; worker-src blob:">
+<title>车尾花园 · 模型间</title>
+<style>
+:root{font-family:system-ui,"Microsoft YaHei",sans-serif;color:#103f39;background:#f6f3e6;--fg:#103f39;--yellow:#ffcc48;--muted:#55776c}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{height:100dvh;display:grid;grid-template-rows:auto 1fr}
+header,footer,nav,.line{display:flex;align-items:center;gap:10px}
+header{background:var(--fg);color:#fffbe6;padding:14px 24px;gap:14px}
+h1{font-size:21px;letter-spacing:.02em}h1 small{color:#ffc64c;padding-left:8px;font-size:.65em}
+.brand{width:40px;height:40px;background:#ffe6a6;border-radius:14px;transform:rotate(-7deg);display:grid;place-items:center}
+.mark{margin-right:auto;line-height:1.15}.en{font:800 9px/1.7 system-ui;letter-spacing:.25em}
+button,.pick,input,select{font:inherit;color:inherit;border:0;outline-offset:3px}
+button,.pick{cursor:pointer;padding:10px 15px;border-radius:10px;font-weight:750;font-size:14px;line-height:20px;background:#fff9e7;color:var(--fg);white-space:nowrap}
+button:hover,.pick:hover{filter:brightness(.94)}button:disabled{opacity:.45;cursor:default}
+.accent,button[aria-pressed=true]{background:var(--yellow);color:var(--fg)}
+.pick:focus-within{outline:2px solid white}.pick input{position:absolute;width:1px;height:1px;opacity:0}
+main{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:0}
+aside{display:flex;flex-direction:column;min-height:0;padding:18px 13px 12px 17px;gap:10px;border-right:1px solid #164a3420}
+#search,select{padding:10px 11px;border-radius:10px;background:#fffdf3;border:1px solid #ddd9c8;min-width:0;font-size:14px}
+.line select{flex:1}.line label{font-size:13px;white-space:nowrap}input[type=checkbox]{accent-color:var(--fg);vertical-align:-2px}
+#count{font-size:12px;color:var(--muted);padding-left:4px}
+#list{overflow:auto;scrollbar-width:thin;display:flex;flex-direction:column;gap:3px;padding-right:3px}
+#list button{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;text-align:left;gap:2px 6px;padding:10px 12px;background:transparent;white-space:normal}
+#list button:hover{background:#fffdf3}#list small{font:12px/1.25 ui-monospace,monospace;grid-row:2;grid-column:1 / 3;opacity:.72;overflow-wrap:anywhere}
+#list i{font:650 11px system-ui;color:var(--muted)}#list .chosen{background:var(--fg);color:#fffbe0}#list .chosen i{color:var(--yellow)}
+#stage{isolation:isolate;position:relative;overflow:hidden;display:flex;flex-direction:column;padding:26px 30px 20px;background:radial-gradient(ellipse at 55% 53%,#fffcdf 0%,#e7efce 40%,#b7d6c6 100%)}
+#stage.drag{box-shadow:inset 0 0 0 6px #ed8324}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;z-index:-1}
+#info{pointer-events:none;max-width:100%;text-shadow:0 1px 12px #f6f6da}h2{font-size:clamp(24px,3.3vw,48px);font-weight:900;letter-spacing:-.025em;line-height:1.28}
+#category{font-size:13px;letter-spacing:.08em;font-weight:800;color:#326453}
+#detail{font:13px/1.7 ui-monospace,monospace;overflow-wrap:anywhere}nav{margin-top:auto;flex-wrap:wrap}
+#note{font-size:13px;margin-bottom:12px;font-weight:600;max-width:630px;line-height:1.6}
+footer{align-items:flex-start;justify-content:space-between;margin-top:13px;gap:14px;font-size:12px;color:#2b564d}
+#note,#info,footer{pointer-events:none}#note{position:absolute;bottom:105px;left:30px;right:30px}
+nav button{box-shadow:0 2px 0 #23564235}#clip{max-width:140px}
+@media(max-width:840px){main{grid-template-columns:235px minmax(0,1fr)}header{padding:10px 12px}#stage{padding:20px 14px}nav{gap:6px}button,.pick{font-size:13px;padding:8px 10px}aside{padding:12px 9px}#note{left:15px;bottom:121px}footer{font-size:11px}.en{display:none}}
+@media(max-width:650px){main{grid-template-columns:100%;grid-template-rows:minmax(0,1fr) minmax(155px,32dvh)}aside{grid-row:2;display:grid;grid-template-columns:1fr 1.4fr;grid-template-rows:auto minmax(0,1fr);padding:9px;gap:7px}#list{grid-column:1/-1}#stage{grid-row:1}#count,footer,.brand,h1 small{display:none}#note{bottom:58px;font-size:11px}h1{font-size:17px}header{gap:7px}#detail{font-size:11px}nav button{padding:7px}#clip{max-width:93px}#category{font-size:11px}}
+</style>
+<header>
+ <div class="brand"><svg viewBox="0 0 36 36" width="32" aria-hidden="true"><path fill="#236744" d="M17 17Q4 19 3 6Q14 4 17 17M18 15Q18 1 33 3Q31 15 18 15"/><path fill="#ef722b" d="M18 13Q34 11 28 24Q26 29 18 34Q10 29 8 24Q2 11 18 13"/></svg></div>
+ <div class="mark"><h1>车尾花园<small>模型间</small></h1><div class="en">TAILGATE GARDEN</div></div>
+ <label class="pick"><input type="file" id="files" accept=".glb" multiple>选 GLB</label>
+ <label class="pick accent"><input type="file" id="folder" webkitdirectory multiple>打开素材目录</label>
+</header>
+<main>
+<aside>
+ <input type="search" id="search" placeholder="搜名字或文件 ID" aria-label="搜索模型">
+ <div class="line"><select id="kind" aria-label="分类"><option value="">全部分类</option></select><label><input id="animated" type="checkbox">带动画</label></div>
+ <div id="count"></div><div id="list"></div>
+</aside>
+<section id="stage">
+ <div id="info"><p id="category"></p><h2 id="name">装车中…</h2><p id="detail"></p></div>
+ <canvas aria-label="三维模型"></canvas>
+ <div id="note" role="status">选择解压后的「工程」目录，或把 GLB 拖到这里。文件只在本机读取。</div>
+ <nav><button id="home">复位</button><button id="turn" aria-pressed="false">旋转</button><button id="play" disabled>播放</button><select id="clip" aria-label="动画片段" hidden></select><button id="wire" aria-pressed="false">线框</button></nav>
+ <footer><span>拖动旋转 · 滚轮缩放 · 右键平移</span><span>本地预览　/　Tripo × Three.js</span></footer>
+</section>
+</main>
+<script>/*VIEWER*/</script>
+</html>

@@ -1,0 +1,582 @@
+[
+  {
+    "id": "arrowsrig",
+    "old": 219940,
+    "size": 152064
+  },
+  {
+    "id": "arch",
+    "old": 198488,
+    "size": 114216
+  },
+  {
+    "id": "balerig",
+    "old": 232812,
+    "size": 162940
+  },
+  {
+    "id": "basketrig",
+    "old": 248780,
+    "size": 170684
+  },
+  {
+    "id": "berry",
+    "old": 123408,
+    "size": 59568
+  },
+  {
+    "id": "beetle",
+    "old": 881724,
+    "size": 190612
+  },
+  {
+    "id": "billboard",
+    "old": 748068,
+    "size": 164828
+  },
+  {
+    "id": "birch",
+    "old": 1037804,
+    "size": 234892
+  },
+  {
+    "id": "bluebox",
+    "old": 574680,
+    "size": 98312
+  },
+  {
+    "id": "boss2",
+    "old": 191488,
+    "size": 122780
+  },
+  {
+    "id": "boss3",
+    "old": 201112,
+    "size": 124272
+  },
+  {
+    "id": "boss4",
+    "old": 197116,
+    "size": 122828
+  },
+  {
+    "id": "boss6",
+    "old": 200776,
+    "size": 128372
+  },
+  {
+    "id": "boss5",
+    "old": 187588,
+    "size": 119888
+  },
+  {
+    "id": "boardwalk",
+    "old": 1136516,
+    "size": 299624
+  },
+  {
+    "id": "canteen",
+    "old": 730620,
+    "size": 134136
+  },
+  {
+    "id": "bossdeluxe",
+    "old": 1047348,
+    "size": 401668
+  },
+  {
+    "id": "bulbpro",
+    "old": 588704,
+    "size": 233404
+  },
+  {
+    "id": "canepro",
+    "old": 627516,
+    "size": 239884
+  },
+  {
+    "id": "cartstand",
+    "old": 223324,
+    "size": 133652
+  },
+  {
+    "id": "clock",
+    "old": 105500,
+    "size": 50792
+  },
+  {
+    "id": "cedarhouse",
+    "old": 1064896,
+    "size": 284360
+  },
+  {
+    "id": "capsulepro",
+    "old": 620508,
+    "size": 251332
+  },
+  {
+    "id": "citruspro",
+    "old": 648996,
+    "size": 258516
+  },
+  {
+    "id": "coachrig",
+    "old": 937756,
+    "size": 344664
+  },
+  {
+    "id": "collectorrig",
+    "old": 1027168,
+    "size": 376816
+  },
+  {
+    "id": "courierrig",
+    "old": 963656,
+    "size": 392424
+  },
+  {
+    "id": "drumrig",
+    "old": 245152,
+    "size": 167656
+  },
+  {
+    "id": "fan",
+    "old": 108364,
+    "size": 52988
+  },
+  {
+    "id": "fender",
+    "old": 137152,
+    "size": 67796
+  },
+  {
+    "id": "fertilizer",
+    "old": 99148,
+    "size": 48520
+  },
+  {
+    "id": "dandelionpro",
+    "old": 758140,
+    "size": 311588
+  },
+  {
+    "id": "dewbell",
+    "old": 683244,
+    "size": 241328
+  },
+  {
+    "id": "flagrig",
+    "old": 217104,
+    "size": 150004
+  },
+  {
+    "id": "floatrig",
+    "old": 221696,
+    "size": 154644
+  },
+  {
+    "id": "fridgerig",
+    "old": 222148,
+    "size": 156528
+  },
+  {
+    "id": "fieldbox",
+    "old": 810152,
+    "size": 180848
+  },
+  {
+    "id": "funwheel",
+    "old": 1230628,
+    "size": 319336
+  },
+  {
+    "id": "fruithd",
+    "old": 570104,
+    "size": 220344
+  },
+  {
+    "id": "frost",
+    "old": 670028,
+    "size": 239792
+  },
+  {
+    "id": "gloves",
+    "old": 104804,
+    "size": 50836
+  },
+  {
+    "id": "gardener",
+    "old": 922348,
+    "size": 286744
+  },
+  {
+    "id": "hornrig",
+    "old": 219100,
+    "size": 153296
+  },
+  {
+    "id": "hoserig",
+    "old": 232324,
+    "size": 160864
+  },
+  {
+    "id": "hydrant",
+    "old": 115992,
+    "size": 58500
+  },
+  {
+    "id": "gardenwall",
+    "old": 864720,
+    "size": 139508
+  },
+  {
+    "id": "kite",
+    "old": 181748,
+    "size": 109120
+  },
+  {
+    "id": "lanternrig",
+    "old": 219872,
+    "size": 150680
+  },
+  {
+    "id": "irispro",
+    "old": 663812,
+    "size": 274396
+  },
+  {
+    "id": "journalrig",
+    "old": 1001996,
+    "size": 392272
+  },
+  {
+    "id": "magicrig",
+    "old": 214208,
+    "size": 151844
+  },
+  {
+    "id": "leafhedge",
+    "old": 905816,
+    "size": 191240
+  },
+  {
+    "id": "magnet",
+    "old": 104496,
+    "size": 51096
+  },
+  {
+    "id": "lilypro",
+    "old": 616588,
+    "size": 239732
+  },
+  {
+    "id": "lotushd",
+    "old": 585460,
+    "size": 204360
+  },
+  {
+    "id": "maplehouse",
+    "old": 1047996,
+    "size": 252516
+  },
+  {
+    "id": "mill",
+    "old": 206168,
+    "size": 122564
+  },
+  {
+    "id": "maplepro",
+    "old": 592940,
+    "size": 229540
+  },
+  {
+    "id": "mapletree",
+    "old": 854232,
+    "size": 255436
+  },
+  {
+    "id": "orchard",
+    "old": 169940,
+    "size": 100252
+  },
+  {
+    "id": "market",
+    "old": 880936,
+    "size": 197592
+  },
+  {
+    "id": "parasol",
+    "old": 210032,
+    "size": 141228
+  },
+  {
+    "id": "mitten",
+    "old": 684956,
+    "size": 123224
+  },
+  {
+    "id": "parasolstand",
+    "old": 154212,
+    "size": 92712
+  },
+  {
+    "id": "minepro",
+    "old": 587588,
+    "size": 234692
+  },
+  {
+    "id": "patch",
+    "old": 107148,
+    "size": 49780
+  },
+  {
+    "id": "palmtree",
+    "old": 1019748,
+    "size": 219816
+  },
+  {
+    "id": "picket",
+    "old": 779736,
+    "size": 128508
+  },
+  {
+    "id": "pickup",
+    "old": 980648,
+    "size": 291324
+  },
+  {
+    "id": "pool",
+    "old": 177488,
+    "size": 100292
+  },
+  {
+    "id": "pine",
+    "old": 901732,
+    "size": 182880
+  },
+  {
+    "id": "pot",
+    "old": 103460,
+    "size": 51176
+  },
+  {
+    "id": "pipe",
+    "old": 741996,
+    "size": 124020
+  },
+  {
+    "id": "potsrig",
+    "old": 218876,
+    "size": 153284
+  },
+  {
+    "id": "prism",
+    "old": 120852,
+    "size": 57512
+  },
+  {
+    "id": "pump",
+    "old": 128228,
+    "size": 57376
+  },
+  {
+    "id": "rocket",
+    "old": 109236,
+    "size": 53640
+  },
+  {
+    "id": "redbarn",
+    "old": 952644,
+    "size": 195956
+  },
+  {
+    "id": "redtower",
+    "old": 978384,
+    "size": 235184
+  },
+  {
+    "id": "pumpkinpro",
+    "old": 576516,
+    "size": 236712
+  },
+  {
+    "id": "sack",
+    "old": 115016,
+    "size": 56152
+  },
+  {
+    "id": "roses",
+    "old": 750912,
+    "size": 164160
+  },
+  {
+    "id": "shears",
+    "old": 123584,
+    "size": 57524
+  },
+  {
+    "id": "shop",
+    "old": 194752,
+    "size": 111468
+  },
+  {
+    "id": "skirig",
+    "old": 259724,
+    "size": 176184
+  },
+  {
+    "id": "spray",
+    "old": 126280,
+    "size": 61204
+  },
+  {
+    "id": "spring",
+    "old": 162872,
+    "size": 99552
+  },
+  {
+    "id": "signboard",
+    "old": 769284,
+    "size": 127656
+  },
+  {
+    "id": "sprinkler",
+    "old": 133128,
+    "size": 65364
+  },
+  {
+    "id": "stall",
+    "old": 194056,
+    "size": 113904
+  },
+  {
+    "id": "sawpro",
+    "old": 626884,
+    "size": 268648
+  },
+  {
+    "id": "stilts",
+    "old": 171284,
+    "size": 102964
+  },
+  {
+    "id": "store",
+    "old": 182784,
+    "size": 106588
+  },
+  {
+    "id": "taperig",
+    "old": 201320,
+    "size": 135644
+  },
+  {
+    "id": "tent",
+    "old": 154444,
+    "size": 92376
+  },
+  {
+    "id": "stickypro",
+    "old": 589212,
+    "size": 250328
+  },
+  {
+    "id": "sycamore",
+    "old": 907852,
+    "size": 242540
+  },
+  {
+    "id": "sunbow",
+    "old": 685176,
+    "size": 243952
+  },
+  {
+    "id": "toolbox",
+    "old": 99280,
+    "size": 47744
+  },
+  {
+    "id": "tentreal",
+    "old": 755264,
+    "size": 181004
+  },
+  {
+    "id": "twine",
+    "old": 1183096,
+    "size": 193348
+  },
+  {
+    "id": "trappro",
+    "old": 610224,
+    "size": 253948
+  },
+  {
+    "id": "water",
+    "old": 106284,
+    "size": 50564
+  },
+  {
+    "id": "vanepro",
+    "old": 593436,
+    "size": 230084
+  },
+  {
+    "id": "wrenchrig",
+    "old": 211520,
+    "size": 147120
+  },
+  {
+    "id": "vinepro",
+    "old": 597640,
+    "size": 243812
+  },
+  {
+    "id": "waterslide",
+    "old": 1031592,
+    "size": 267632
+  },
+  {
+    "id": "whippro",
+    "old": 717728,
+    "size": 310856
+  },
+  {
+    "id": "grass_Diffuse.jpg",
+    "old": 646551,
+    "size": 232498
+  },
+  {
+    "id": "road_arm.jpg",
+    "old": 1086945,
+    "size": 349738
+  },
+  {
+    "id": "road_Diffuse.jpg",
+    "old": 739513,
+    "size": 187254
+  },
+  {
+    "id": "road_nor_gl.jpg",
+    "old": 1237059,
+    "size": 450678
+  },
+  {
+    "id": "tile_Diffuse.jpg",
+    "old": 436555,
+    "size": 116096
+  },
+  {
+    "id": "tile_nor_gl.jpg",
+    "old": 507750,
+    "size": 84900
+  },
+  {
+    "id": "wood_Diffuse.jpg",
+    "old": 599581,
+    "size": 90050
+  },
+  {
+    "id": "wood_nor_gl.jpg",
+    "old": 681552,
+    "size": 91006
+  }
+]

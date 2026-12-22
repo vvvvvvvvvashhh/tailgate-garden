@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>车尾花园 · 战斗界面试样</title>
+<style>
+*{box-sizing:border-box}body{margin:0;display:grid;place-items:center;min-height:100dvh;background:#17262d;color:#fff8d8;font-family:"Microsoft Yahei",sans-serif;user-select:none}
+main{position:relative;isolation:isolate;width:min(100vw,177.87dvh);aspect-ratio:1672/940;overflow:hidden;container-type:inline-size;cursor:none;touch-action:none}#scene{width:100%;height:100%;position:absolute;object-fit:fill;pointer-events:none}
+svg{overflow:visible;display:block}#truck{position:absolute;width:15.2%;left:1.45%;top:2.45%;transform:rotate(-3deg);filter:drop-shadow(.05cqw .24cqw .1cqw #45243072)}.heart{transition:opacity .18s}#nectar{position:absolute;left:21.2%;bottom:1.12%;width:7.8%;transform:translateX(-50%) rotate(4deg);filter:drop-shadow(.09cqw .19cqw .09cqw #4e291b90)}
+#aim{position:absolute;left:50%;top:32.5%;width:3.1cqw;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 .1cqw .04cqw #40243680);will-change:left,top}
+#hit{position:absolute;inset:0;pointer-events:none}#menu{position:absolute;right:1.6%;top:2.7%;width:3.05%;background:transparent;border:0;padding:0;cursor:pointer;filter:drop-shadow(0 .16cqw .1cqw #34181180)}
+#cover{position:absolute;z-index:5;inset:0;background:#22132699;backdrop-filter:blur(.3cqw);display:grid;place-content:center;cursor:auto;text-align:center}#cover[hidden]{display:none}
+section{border:.35cqw solid #512c21;border-radius:2cqw 1.6cqw 2.2cqw 1.3cqw;background:#ffefbe;color:#58311e;box-shadow:inset 0 0 0 .25cqw ivory,0 .5cqw #582d1c;padding:2cqw 3cqw;font-size:1.1cqw;line-height:1.8}
+h1{font-size:2.28cqw;margin:0;line-height:1.1;transform:rotate(-2deg);color:#287463}p{margin:1.4cqw 0 .6cqw}section button,section a{display:inline-block;margin:.45cqw .2cqw;border:.18cqw solid #4c2818;border-radius:1.1cqw;background:#fffaf0;color:#532f23;text-decoration:none;box-shadow:0 .2cqw #714128;font:900 1.08cqw "Microsoft Yahei";padding:.65cqw 1cqw;cursor:pointer}section button:hover,section a:hover{background:#ffcf50}#go{background:#247965;color:#fffbd6}#go:hover{background:#378e70}small{display:block;font-size:.9cqw;opacity:.82}
+#impact{position:absolute;left:50%;top:50%;width:6%;pointer-events:none;opacity:0}
+</style>
+<main id="stage">
+<img id="scene" src="花弓.png" alt="晴天郊区的车尾视角。左边收集花露，中间手动瞄准，右边自动保护。">
+<svg id="truck" viewBox="0 0 260 86" aria-label="皮卡车况">
+<defs>
+<linearGradient id="enamel" x2="0" y2="1"><stop stop-color="#488c80"/><stop offset=".42" stop-color="#286462"/><stop offset="1" stop-color="#123442"/></linearGradient>
+<linearGradient id="red" x2=".15" y2="1"><stop stop-color="#ff9150"/><stop offset=".5" stop-color="#ff4733"/><stop offset="1" stop-color="#bd1832"/></linearGradient>
+<g id="berry" stroke-linejoin="round">
+<path d="M20 42Q-7 20 3 9Q9 1 19 9Q33 -2 39 9Q47 23 20 42Z" fill="#10272c" stroke="#171b22" stroke-width="4"/>
+<g class="fill"><path d="M20 40Q-6 19 4 9Q11 2 19 10Q32 -1 38 9Q46 22 20 40Z" fill="url(#red)" stroke="#ffdf8d" stroke-width="2.4"/>
+<path d="M9 18Q8 12 13 12" fill="none" stroke="#fffbe6" stroke-linecap="round" stroke-width="3.6"/>
+<path d="M20 8Q13 8 11 1Q17 0 21 5Q24 -3 31 -2Q30 6 20 8" fill="#9ac534" stroke="#283739" stroke-width="2"/></g></g></defs>
+<path d="M10 20L247 16Q258 17 255 34L250 60Q248 70 232 70L13 75Z" fill="url(#enamel)" stroke="#3a2223" stroke-width="10"/>
+<path d="M10 20L247 16Q258 17 255 34L250 60Q248 70 232 70L13 75Z" fill="none" stroke="#fff5c8" stroke-width="5"/>
+<g stroke-linejoin="round" stroke-linecap="round" stroke="#3b2221" stroke-width="4" transform="rotate(5 48 36)">
+<path d="M8 57L5 28L43 28L43 8L70 7L82 32L96 36L95 60L6 63Z" fill="#42c2ac" stroke="#fff2c0" stroke-width="10"/>
+<path d="M8 57L5 28L43 28L43 8L70 7L82 32L96 36L95 60L6 63Z" fill="#39b8a5"/>
+<path d="M50 15L66 15L73 31L50 30Z" fill="#164553" stroke-width="3"/><path d="M53 24L59 17" stroke="#b9f4ed" stroke-width="2"/>
+<path d="M11 34H41M48 39H55" stroke="#fff7cd" stroke-width="3"/><path d="M89 39V45M16 49L40 48" stroke="#ffd351" stroke-width="6"/>
+<g fill="#222438" stroke="#fff3c3" stroke-width="3"><circle cx="25" cy="62" r="13"/><circle cx="76" cy="62" r="13"/></g>
+<path d="M25 62h1M76 62h1" stroke-width="8" stroke="#e0c698"/></g>
+<g class="heart"><use href="#berry" x="105" y="24"/></g><g class="heart"><use href="#berry" x="153" y="23"/></g><g class="heart"><use href="#berry" x="201" y="22"/></g></svg>
+<svg id="nectar" viewBox="0 0 127 47"><path d="M25 4L112 5Q124 6 122 18L119 35Q118 43 105 42L22 43Z" fill="#ffe8a1" stroke="#542c1a" stroke-width="5"/><path d="M48 9L112 10" stroke="#fff7d2" stroke-width="4" stroke-linecap="round"/>
+<path d="M27 -5C31 8 47 13 47 26C47 54 5 54 6 26Q6 17 27 -5Z" fill="#ff9c13" stroke="#522a19" stroke-width="5" stroke-linejoin="round"/><path d="M16 30Q12 24 24 14" fill="none" stroke="#ffffc0" stroke-width="6" stroke-linecap="round"/>
+<text id="dew" x="81" y="35" font-family="Arial Black, Segoe UI, sans-serif" text-anchor="middle" font-size="33" font-weight="1000" fill="#572519">35</text></svg>
+<div id="hit"></div>
+<svg id="impact" viewBox="-50 -50 100 100"><path d="M0 -45L6 -10L34 -29L13 -3L48 10L10 8L23 39L-3 15L-26 43L-11 7L-47 -5L-13 -10L-21 -35L-3 -14Z" fill="#ffe546" stroke="#fffbea" stroke-width="3"/></svg>
+<svg id="aim" viewBox="-25 -25 50 50">
+<defs><path id="leaf" d="M0 -8Q-8 -14 -1 -22Q7 -18 0 -8Z" fill="currentColor" stroke="#3a2525" stroke-width="1.85" stroke-linejoin="round"/></defs>
+<g id="petals" color="#fffadc"><use href="#leaf"/><use href="#leaf" transform="rotate(90)"/><use href="#leaf" transform="rotate(180)"/><use href="#leaf" transform="rotate(270)"/></g><circle r="2.1" fill="#ffdd51" stroke="#402219" stroke-width="1.4"/></svg>
+<button id="menu" aria-label="暂停和切换方案" title="暂停与切换 · Esc"><svg viewBox="0 0 50 50"><path d="M3 16Q3 5 17 4L37 5Q47 6 46 20L44 38Q43 46 30 46L12 44Q2 43 3 28Z" stroke="#462c20" stroke-width="4" fill="#fff0bd"/><path d="M19 16V33M31 16V33" fill="none" stroke="#33534b" stroke-width="6" stroke-linecap="round"/></svg></button>
+<aside id="cover" hidden><section><h1>车尾花园</h1><p>界面试样　·　点击试射，按 V 模拟受损，按 R 恢复</p>
+<small>花露自动积累，点击左盆可花 20 滴修复一格车况</small>
+<button id="a">1　蜜铃兰 · 花弓 · 冰刺兰</button><button id="b">2　金桔 · 石榴 · 蒲公英</button><br>
+<a href="01_设计准则.md">设计准则</a><a href="03_设计图鉴.html">设计图鉴</a><button id="go">返回画面　Esc</button></section></aside>
+</main>
+<script>
+const $=id=>document.getElementById(id), stage=$('stage'),aim=$('aim'),cover=$('cover'),dew=$('dew');
+let hp=3,money=35,kit=1;
+const beat=el=>el.animate([{scale:1},{scale:1.18},{scale:1}],{duration:240});
+function refresh(){document.querySelectorAll('.heart').forEach((o,i)=>o.style.opacity=i<hp?1:.18);dew.textContent=money}
+function pause(open){cover.hidden=!open;aim.hidden=open;aim.style.visibility=open?'hidden':'visible'}
+function setup(k){kit=k;$('scene').src=k===1?'花弓.png':'石榴.png';pause(false)}
+function wound(){if(!hp)return;hp--;refresh();$('hit').animate([{boxShadow:'inset 0 0 6cqw 1cqw #ff452bc2'},{boxShadow:'inset 0 0 1cqw transparent'}],400);beat($('truck'))}
+function follow(e){let r=stage.getBoundingClientRect();let x=100*(e.clientX-r.left)/r.width,y=100*(e.clientY-r.top)/r.height;aim.style.left=x+'%';aim.style.top=y+'%';return [x,y]}
+stage.onpointermove=e=>{if(cover.hidden)follow(e)};
+stage.onpointerdown=e=>{if(!cover.hidden||e.target.closest('button')||e.button!==0)return;
+const [x,y]=follow(e);
+if(x>12&&x<31&&y>72){if(hp<3&&money>=20){hp++;money-=20;refresh();beat($('truck'))}beat($('nectar'));return}
+const mark=$('impact');mark.style.left=x+'%';mark.style.top=y+'%';mark.animate([{opacity:1,transform:'translate(-50%,-50%) scale(.3)'},{opacity:.98,transform:'translate(-50%,-50%) rotate(7deg) scale(.8)',offset:.18},{opacity:0,transform:'translate(-50%,-50%) scale(1.15)'}],210);
+aim.animate([{scale:1.32},{scale:1}],170);
+};
+$('menu').onclick=()=>pause(true);$('go').onclick=()=>pause(false);$('a').onclick=()=>setup(1);$('b').onclick=()=>setup(2);
+onkeydown=e=>{if(e.repeat)return;const key=e.key.toLowerCase();if(key==='escape')pause(cover.hidden);if(key==='1'||key==='2')setup(+key);if(!cover.hidden)return;if(key==='v')wound();if(key==='r'){hp=3;money=35;refresh()}};
+setInterval(()=>{if(cover.hidden&&money<99&&!document.hidden){money++;refresh();beat($('nectar'))}},2500);
+</script></html>

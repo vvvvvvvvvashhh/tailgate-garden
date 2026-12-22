@@ -1,0 +1,1343 @@
+[
+  {
+    "file": "arch.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "One tall wide carnival finish-line arch, two white posts support a teal and gold archway wrapped in giant orange and red garden flowers and yellow festoon light bulbs, extremely wide clear opening in the middle for a truck to pass, no base. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "arrows.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. A parking attendant in reflective green vest, holding a giant pink road arrow sign in each hand, two large arrows pointing outwards in opposite directions. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "arrowsrig.glb",
+    "origin": "rig_model",
+    "source": "arrows"
+  },
+  {
+    "file": "bale.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A silly farm zombie lumberjack with googly eyes and purple skin pushing a huge cylinder of yellow hay bound with rope, only his head in a straw hat and hands visible above horizontal barrel of hay. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "balerig.glb",
+    "origin": "rig_model",
+    "source": "bale"
+  },
+  {
+    "file": "barn.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "Single large red wooden American strawberry barn building with a giant ripe strawberry roof ornament, green leaf crown, dramatic white X double doors, cheerful sunny farm. Full building isolated. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "basket.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Small farmhand in a checkered shirt trying to carry a ridiculously tall leaning stack of three wooden bushel crates filled with strawberries. His head sticks out to one side. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "basketrig.glb",
+    "origin": "rig_model",
+    "source": "basket"
+  },
+  {
+    "file": "bedliner.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 16500,
+    "pbr": true,
+    "prompt": "Only the rear CARGO BED part of a classic 1955 American turquoise pickup. One rectangular 3 sided box open at the FRONT and TOP. Isolated truck bed component. Seen from inside the vehicle. Floor made of long strips of honey-colored oak wood bolted to shiny steel strips, two thick parallel seafoam enamel metal sidewalls with rounded chrome edges and wheel wells inside, and a low rear tailgate. Sun bleached mint paint, realistic chipped paint, aged orange rust seams, brushed stainless steel. No cab, no vehicle front, no wheels, no tires, no roof. Empty inside. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "beetle.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 10500,
+    "pbr": true,
+    "prompt": "An old sky blue vintage American station wagon automobile with wood side panels, whitewall tires, chrome bumpers, patina paint, no people inside. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "bell.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4500,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. Glowing yellow lily of the valley, three large downward curving golden bell flowers on arching green stems each with a single giant drop of amber honey below. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "berry.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 3200,
+    "pbr": false,
+    "prompt": "Oversize red ripe garden strawberry plump with little seeds and big mint green leaf cap. Single fruit. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "billboard.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 10500,
+    "pbr": true,
+    "prompt": "A mint and coral vintage American ice cream diner with stylized flamboyant art deco neon trim, horizontal stripes, chrome scalloped roof, plate glass windows, oversized ice cream cone on top. Full building, sunny town. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "birch.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13000,
+    "pbr": true,
+    "prompt": "One tall quaking birch tree, multiple slim white trunks, dense clusters of tiny golden green leaves, natural irregular loose crown, lifelike foliage in summer wind. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "bluebox.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 5800,
+    "pbr": true,
+    "prompt": "A single rural USA red mailbox on worn wooden post. Highly detailed silver hardware and yellow small mailbox flag bent upwards, white envelopes at the mouth, slightly chipped scarlet lacquered metal. Realistic materials. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "boardwalk.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 18000,
+    "pbr": true,
+    "prompt": "American Victorian raised cottage home on the shore, pretty light blue clapboard facade, steep shingled roof, elaborate white Victorian porch and large glass windows, small dormers, flowering planters, a whole complete building. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "boss1.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 9000,
+    "pbr": false,
+    "prompt": "Massive street sweeper truck with two gigantic circular spinning golden brush wheels in front and wide flat teal cab, a big goofy purple zombie janitor driver with large eyes in the cab. Big orange beacon on the roof. Comic mini-boss vehicle. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "boss2.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 8500,
+    "pbr": false,
+    "prompt": "Huge brass and strawberry red pear-shaped steam jam factory on tractor wheels. A silly purple zombie cook driver with giant eyes and white toque on top, arched steam pipe to the side, big open latch. Whimsical madcap boss vehicle. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "boss3.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 8500,
+    "pbr": false,
+    "prompt": "Huge supermarket racing vehicle made of a train of interlocked shopping carts, giant yellow cash register cockpit, goofy lavender zombie driver with a green supermarket visor on top, huge rubber wheels. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "boss4.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 8500,
+    "pbr": false,
+    "prompt": "Comedic huge aqua jet boat monster truck on big wheels with two huge curved orange fins forming a crescent moon silhouette. A goofy lavender zombie lifeguard with yellow glasses in the driver's seat, golden propeller on the front. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "boss5.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 8500,
+    "pbr": false,
+    "prompt": "A magnificent golden parade float on purple wheels with a gigantic six petal vertical orange pinwheel flower on front, broad carnival decorations, crazy purple zombie conductor on top wearing an outlandish yellow hat. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "boss6.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 8500,
+    "pbr": false,
+    "prompt": "An imposing monster truck carrying an enormous upside down funnel-shaped water tower topped with a big red tulip flower, two red valve wheels and chunky brass pipes on the front, a manic lavender zombie driver in mint green cab. Epic final boss. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "bossdeluxe.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 17000,
+    "pbr": true,
+    "prompt": "An over-the-top die-cast mint and orange municipal street sweeper racing vehicle with two very large bristly golden yellow spinning circular brushes protruding downwards and shining chrome side exhausts and orange flashing emergency lights. A grumpy purple zombie with a large head and big white cartoon eyes in the cockpit. Comically strange game boss. Front view, avatar with all vehicle attached. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No other characters, no words, no base."
+  },
+  {
+    "file": "bow.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 5500,
+    "pbr": false,
+    "prompt": "A flowering living slingshot weapon GROWN entirely from a beautiful magenta orchid flower, in a round squat terracotta flower pot, with a Y silhouette. Two huge symmetrical thick upturned rose pink lily petals with creamy white centers rising left and right form a wide open U. A living green vine stretches between tips like a slingshot holding a radiant amber gold seed. Broad green leaves forming a compact rosette at the base. No faces, no animal parts, no metal. Rear and front equally beautiful. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "bulb.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. Huge golden yellow pear-shaped raffia gourd with thick shiny ridges, curled tendril, three dewdrops on its rind. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "bulbpro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. Huge golden yellow pear-shaped raffia gourd with thick shiny ridges, curled tendril, three dewdrops on its rind. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "bush.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2800,
+    "pbr": false,
+    "prompt": "One low wide lush evergreen bush with clusters of pretty pink hydrangeas, dense garden shrub, no pot. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "cane.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. Three tall jade bamboo stalks of different lengths leaning forward with open angled tips like a pan flute. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "canepro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. Three tall jade bamboo stalks of different lengths leaning forward with open angled tips like a pan flute. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "canteen.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 8500,
+    "pbr": true,
+    "prompt": "A vintage worn hammered red copper watering can with a brass nozzle, two handles, a stamped brass sun emblem in the center, green patina and a small engraved golden leaf. Cottage garden prop. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "capsule.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. Crown of THREE big pinkish red exploding impatiens seed capsules with curled yellow shells like corkscrews. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "capsulepro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. Crown of THREE big pinkish red exploding impatiens seed capsules with curled yellow shells like corkscrews. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "cart.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7600,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Crazy thin courier in yellow cap yellow shirt blue short trousers pushing a single metallic shopping cart towards the viewer as he runs, full of grocery bags. Both hands on handle. Large red trolley with four small wheels and tapered front. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "cartrig.glb",
+    "origin": "rig_model",
+    "source": "cart"
+  },
+  {
+    "file": "cartstand.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "One parking shelter for supermarket carts, turquoise arches with ribbed curved plastic roof, three shopping trolleys and a cluster of helium balloons. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "cedarhouse.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 21000,
+    "pbr": true,
+    "prompt": "One photoreal beautiful two story slightly whimsical Queen Anne American suburban home 1910 style with a steep asymmetrical tiled gable roof with attic and a red brick chimney, ivory painted wooden clapboard, detailed dark teal raised shutters, large dark windows, a warm yellow porch with a red door, wooden handrails, dormer windows, flower boxes, white wooden pillars. Whole building with realistic architectural details seen from street level, isolated. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "citrus.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. A tiny kumquat tree with winding trunk and three very large bright orange gold citrus fruits and white star blossoms. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "citruspro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. A tiny kumquat tree with winding trunk and three very large bright orange gold citrus fruits and white star blossoms. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "clock.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "Vintage cherry red round alarm clock with two yellow bells on top and two stubby feet. Ivory dial with chunky hands. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "coach.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 17000,
+    "pbr": true,
+    "prompt": "Full body original highly expressive big-headed cartoon zombie townsfolk, a premium detailed 3D animated comedy character with believable real material textures. Blue lavender skin, tiny freckles and dark circles, googly protruding white eyes with both black pupils very clearly visible, silly surprised open mouth showing just three big teeth, ragged colorful 1980s clothes, elaborate stitches, scuffed shoes and bent knees, clear silhouette and plump forms, no gore. A large curvy middle-aged female roller disco aerobics coach with a mass of curly lilac hair, coral headband, turquoise colorblock windbreaker with pink and yellow diagonal stripes, yellow fanny pack, ripped magenta leggings and vintage roller skates. Full body upright neutral A pose with two separate arms angled slightly outward and feet apart for animation rigging. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No other characters, no words, no base."
+  },
+  {
+    "file": "coachrig.glb",
+    "origin": "rig_model",
+    "source": "coach"
+  },
+  {
+    "file": "collector.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 17000,
+    "pbr": true,
+    "prompt": "Full body original highly expressive big-headed cartoon zombie townsfolk, a premium detailed 3D animated comedy character with believable real material textures. Blue lavender skin, tiny freckles and dark circles, googly protruding white eyes with both black pupils very clearly visible, silly surprised open mouth showing just three big teeth, ragged colorful 1980s clothes, elaborate stitches, scuffed shoes and bent knees, clear silhouette and plump forms, no gore. Burly giant garbage collector with red trucker cap, short brown moustache, red checked flannel shirt with torn sleeves, tattered denim overalls and brown boots. Massive round zinc dustbin lid held upright as a visible shield on his left arm. Legs and feet separate in a wide standing pose. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No other characters, no words, no base."
+  },
+  {
+    "file": "collectorrig.glb",
+    "origin": "rig_model",
+    "source": "collector"
+  },
+  {
+    "file": "courier.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 17000,
+    "pbr": true,
+    "prompt": "Full body original highly expressive big-headed cartoon zombie townsfolk, a premium detailed 3D animated comedy character with believable real material textures. Blue lavender skin, tiny freckles and dark circles, googly protruding white eyes with both black pupils very clearly visible, silly surprised open mouth showing just three big teeth, ragged colorful 1980s clothes, elaborate stitches, scuffed shoes and bent knees, clear silhouette and plump forms, no gore. Full body of a skinny purple zombie grocery delivery boy wearing a yellow and blue baseball uniform, oversized yellow backpack and baseball cap with fluffy brown hair. He is pushing a giant red grocery shopping trolley on 4 distinct little wheels full of fresh vegetables. Clear front view of cart, hands gripping horizontal bar, legs running behind. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No other characters, no words, no base."
+  },
+  {
+    "file": "courierrig.glb",
+    "origin": "rig_model",
+    "source": "courier"
+  },
+  {
+    "file": "dandelion.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. Two huge fluffy round light powder blue dandelion seed heads with tiny white stars sticking out, on thin stalks. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "dandelionpro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. Two huge fluffy round light powder blue dandelion seed heads with tiny white stars sticking out, on thin stalks. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "dewbell.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 10500,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. A lily of the valley with three large bell-shaped orange yellow blossoms dangling on graceful arching stems each carrying a giant glowing amber dewdrop, large deep green lance-shaped leaves at the foot. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "drum.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. A rotund marching band drummer with a massive blue bass drum strapped to his stomach, holding two red-tipped drumsticks high in the air, tiny drum major hat. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "drumrig.glb",
+    "origin": "rig_model",
+    "source": "drum"
+  },
+  {
+    "file": "fan.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "An orange handheld garden leaf blower with black wide nozzle and curved handle, chunky toy style. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "fence.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2600,
+    "pbr": false,
+    "prompt": "One straight low garden white picket fence, 9 pickets between two chunky square end posts, exactly one section viewed from front, flawless ivory painted wood, tiny daisies at foot. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "fender.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "A curved shiny heavy chrome automobile bumper with two large visible chunky copper coil springs on its back and a teal central plate. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "fertilizer.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "A broad canvas sack of fertilizer standing up with brown soil at the open top and a bright oversized flower symbol painted on the pink front. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "fieldbox.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 11000,
+    "pbr": true,
+    "prompt": "Open wooden tool box for gardening, worn varnished honey oak planks, red handle, brass brackets, filled with old garden trowels, seed packets and a garden fork. Rustic colorful miniature garden kit. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "flag.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Lively parade marshal in red uniform frantically waving an oversized vivid pink triangular pennant flag on a wooden pole. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "flagrig.glb",
+    "origin": "rig_model",
+    "source": "flag"
+  },
+  {
+    "file": "float.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Plump swimmer with red swimming cap and yellow goggles in striped swim shorts wedged inside a massive inflatable round vivid orange rescue ring. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "floatrig.glb",
+    "origin": "rig_model",
+    "source": "float"
+  },
+  {
+    "file": "fridge.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Large heavy-set appliance courier in orange jumpsuit carrying a single huge upright rectangular pale mint vintage refrigerator on his back, little head poking out the side. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "fridgerig.glb",
+    "origin": "rig_model",
+    "source": "fridge"
+  },
+  {
+    "file": "frost.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 10500,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. A symmetric low starburst of beautiful thick blue-violet agave leaves, the tips of every purple leaf tipped by large sparkling translucent icy cyan crystal spikes. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "fruithd.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 10500,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. A giant split open scarlet red pomegranate with thick pointed petals of rind bursting apart to reveal a dense cluster of juicy ruby-like seeds. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "funwheel.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 16600,
+    "pbr": true,
+    "prompt": "One large elaborate realistic fairground ferris wheel with intricate painted red and gold steel radial support beams, many royal blue and orange passenger gondolas. Entire ride with support frame, brass details. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "gardener.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 17000,
+    "pbr": true,
+    "prompt": "Full body original highly expressive big-headed cartoon zombie townsfolk, a premium detailed 3D animated comedy character with believable real material textures. Blue lavender skin, tiny freckles and dark circles, googly protruding white eyes with both black pupils very clearly visible, silly surprised open mouth showing just three big teeth, ragged colorful 1980s clothes, elaborate stitches, scuffed shoes and bent knees, clear silhouette and plump forms, no gore. A lanky tall gardener in green dungarees with a ripped straw hat leaning forward pushing a bright scarlet lawnmower with a black motor and angled chrome handle. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No other characters, no words, no base."
+  },
+  {
+    "file": "gardenerrig.glb",
+    "origin": "rig_model",
+    "source": "gardener"
+  },
+  {
+    "file": "gardenwall.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 6800,
+    "pbr": true,
+    "prompt": "A beautiful low garden wall of hand-laid weathered brick and dark stone coping, a few hanging ivy vines and wildflowers growing up the sides. Straight horizontal retaining wall isolated with no base. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "gloves.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "One large bright yellow leather gardening glove standing upright, spiky shapes of separated fingers and a mint wrist cuff. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "home.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 8000,
+    "pbr": false,
+    "prompt": "One whole stylized sunny American suburban two-storey cottage, slightly wonky curved red tiled gable roof, sunny warm butter yellow wooden siding, white double-hung windows with aqua blue shutters, chimney, front porch, oversized white pillars, turquoise front door, flower window boxes. Freestanding house only seen head on. No grass or land. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "horn.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Eccentric salesman in teal vest, pink bow tie and white sunglasses blowing through a giant bright red megaphone angled towards the front and side, huge cone. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "hornrig.glb",
+    "origin": "rig_model",
+    "source": "horn"
+  },
+  {
+    "file": "hose.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. A plumber in a blue boiler suit carrying a huge arched yellow garden hose looping in a clear upside down U high above his head. Large brass nozzle. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "hoserig.glb",
+    "origin": "rig_model",
+    "source": "hose"
+  },
+  {
+    "file": "house.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7000,
+    "pbr": false,
+    "prompt": "Single peach pink tall house with deep blue layered shingles and crooked rooflines, bay windows, white front stairs, rounded porch with flower planter, wood siding, storybook Americana suburban pastel home, whole building isolated. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "hydrant.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 3200,
+    "pbr": false,
+    "prompt": "Round dense clusters of daisies white yellow and peach wildflowers with no visible soil or container, low grass tufts. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "ice.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4300,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. Round burst of rigid purple agave thick pointed succulent leaves radiating outward with frosty azure crystal spear tip edges. symmetrical spiky purple and blue star. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "iris.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. Two intertwined cobalt iris buds shaped like a very tall sharp spiral drill spear tapering to one tip. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "irispro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. Two intertwined cobalt iris buds shaped like a very tall sharp spiral drill spear tapering to one tip. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "journal.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 17000,
+    "pbr": true,
+    "prompt": "Full body original highly expressive big-headed cartoon zombie townsfolk, a premium detailed 3D animated comedy character with believable real material textures. Blue lavender skin, tiny freckles and dark circles, googly protruding white eyes with both black pupils very clearly visible, silly surprised open mouth showing just three big teeth, ragged colorful 1980s clothes, elaborate stitches, scuffed shoes and bent knees, clear silhouette and plump forms, no gore. An extremely skinny retired balding paper boy in blue and yellow striped bathrobe and fuzzy slippers. Round reading glasses, messy tufts of grey hair, comically angry face, holding large open folded newspaper high in both hands by the sides of his head. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No other characters, no words, no base."
+  },
+  {
+    "file": "journalrig.glb",
+    "origin": "rig_model",
+    "source": "journal"
+  },
+  {
+    "file": "kite.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Purple lanky zombie hanging under an enormous lemon yellow red diamond shaped kite with twin triangular tails, flying with arms and legs dangling. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "lantern.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Skinny nightwatchman in navy raincoat holding high a huge golden hurricane lantern hanging from a tall hook with arched arm. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "lanternrig.glb",
+    "origin": "rig_model",
+    "source": "lantern"
+  },
+  {
+    "file": "leafhedge.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 8200,
+    "pbr": true,
+    "prompt": "Dense green garden hedge of roses with many individually articulated green leaves, tiny bright white and pink dainty rose flowers, sprawling outward branches, elongated low oval mass. Photoreal and detailed, no pot. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "light.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2500,
+    "pbr": false,
+    "prompt": "One street lamp with a gracefully curved mint enameled upright pole and warm yellow bell shaped glass lamp housing at the end. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "lily.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. One wide white calla lily blossom with a yellow spadix, a large single flared trumpet shaped flower opening sideways. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "lilypro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. One wide white calla lily blossom with a yellow spadix, a large single flared trumpet shaped flower opening sideways. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "lotus.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. A single huge green conical lotus seed pod showing a cluster of seven raised circular golden seeds on the top tilted towards viewer. Lily pads around it. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "lotushd.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 10500,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. Large lime green lotus seed pod, oversized cone where the broad flat end faces the viewer at an angle, with seven circular holes filled with yellow gold seeds, wide waxy lotus leaves. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "magic.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. A slender street magician in purple satin tuxedo with a ridiculously wide black hat erupting into large star-shaped orange confetti, starburst silhouette. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "magicrig.glb",
+    "origin": "rig_model",
+    "source": "magic"
+  },
+  {
+    "file": "magnet.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "One very thick bright red U-shaped horseshoe magnet with white metal ends facing upwards. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "mail.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2600,
+    "pbr": false,
+    "prompt": "One cartoon red rural mailbox with raised yellow flag on white wooden post, a few letters inside, entire object. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "maple.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. One enormous tilted pair of vivid orange winged maple seeds in a wide V like a two-bladed boomerang. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "maplehouse.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 18500,
+    "pbr": true,
+    "prompt": "One picturesque red American craftsman home from the 1920s with broad terracotta shingles hip roof, red painted weatherboard facade, exposed wooden beams, wide white wooden front porch with architectural columns, large dark glazed windows, stone steps. Architectural model. Complete house isolated without terrain. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "maplepro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. One enormous tilted pair of vivid orange winged maple seeds in a wide V like a two-bladed boomerang. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "mapletree.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 18000,
+    "pbr": true,
+    "prompt": "One realistic mature full leaf red maple tree in summer, natural canopy of many clusters of thousands of small individual light green leaves, branching structure visible between the rough open leafy clusters, realistic spreading tree crown and a long grey brown branching trunk, like a tree on a street in suburban California, no lawn. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "market.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 15500,
+    "pbr": true,
+    "prompt": "Large American art deco 1950s retro corner shop building with mint-green enamel tiles, red striped awnings, bright glass windows, flower pots, entryway, thick chrome edging and a round red apple ornament on top. Whole storefront, 2 stories tall. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "mill.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "A tall rustic windmill on a stone base with four giant red and ivory blades on front, a blue Dutch roof, fairy tale farm countryside. Complete structure. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "mine.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. Several oval spiny green burdock burrs growing out of a broad low rosette, compact and lumpy. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "minepro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. Several oval spiny green burdock burrs growing out of a broad low rosette, compact and lumpy. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "mitten.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 7500,
+    "pbr": true,
+    "prompt": "A worn pair of yellow ochre leather work gloves with dark green fabric cuffs and seams stacked casually on top of one another on their sides, realistic folds, empty gloves only. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "mower.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7000,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Lanky suburban gardener in a sun hat and green overalls pushing a low red wheeled vintage lawnmower, handles diagonal, forward hunched. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "mowerrig.glb",
+    "origin": "rig_model",
+    "source": "mower"
+  },
+  {
+    "file": "oak.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 3000,
+    "pbr": false,
+    "prompt": "One tall comically bent topiary cypress tree tapering like a teardrop, clumps of rich deep green foliage over a short brown trunk in sunny suburban style. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "orchard.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "A wooden roadside fruit market stall overflowing with strawberries and pumpkins, cream coral striped cloth canopy with curved scalloped edges, hand painted green crates. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "palm.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "Tall tropical palm tree, gracefully bent thin brown trunk, large arched cutout rounded green fronds and coconuts. No sand or ground. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "palmtree.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 11700,
+    "pbr": true,
+    "prompt": "Realistic tall palm tree one slender curved fibrous trunk, irregular silhouette, many long feathery arched fronds with detailed jagged leaves separated towards the tips, mature palm tree in Santa Monica. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "paper.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Senior morning jogger with a long pointed nose and pink bald scalp, faded burgundy bathrobe, slippers, stretching out a gigantic unfolded newspaper in both hands like a wide W. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "paperrig.glb",
+    "origin": "rig_model",
+    "source": "paper"
+  },
+  {
+    "file": "parasol.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Lady in pastel blue sundress dangling under one giant open lemon yellow beach parasol above her head, flared dome with white scalloped edges. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "parasolstand.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "A vibrant coral and cream striped beach parasol above a yellow deck chair, pink beach ball at its foot. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "parked.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 3200,
+    "pbr": false,
+    "prompt": "Classic American 1950s rounded lemon yellow automobile, whitewall tires, rounded chrome and front grille. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "patch.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "One black round rubber tire repair patch with orange raised rim and a white cross in center. Single thick puck tilted upright. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "picket.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 5600,
+    "pbr": true,
+    "prompt": "One section of authentic American white wooden picket fence with two capped square end posts and 12 pickets in between. White paint detailed chips and peeling, realistic wooden structure, tiny green vine climbing up one side. Wide straight fence section. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "pickup.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 25000,
+    "pbr": true,
+    "prompt": "A highly detailed complete vintage American 1950s mint turquoise blue pickup truck with open empty truck bed, worn varnished WOODEN CARGO BED FLOOR, scuffed tailgate panel visible at rear, paint chipped orange rust along the rails, chrome bumpers, fenders and rounded roof, glass windows and black tires. A highly realistic collectible restored car. Whole single truck. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "pine.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 9000,
+    "pbr": true,
+    "prompt": "One solitary realistic dark green evergreen cypress conifer, tall uneven tapering tree crown with irregular clusters of detailed needles and feathery twiggy branches. Exposed bark, full length from trunk to tip. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "pipe.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 6500,
+    "pbr": true,
+    "prompt": "An authentic street lamp of dark patinated wrought iron, curved upper bracket, vintage bell shaped lantern with pale yellow frosted glass. Oxidized metal details. Entire single post. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "plank.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 3200,
+    "pbr": false,
+    "prompt": "A low rectangular wooden flower crate, open top wooden slats faded stamped turquoise with two decorative brass corners. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "pomegranate.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. A large deep red pomegranate fruit split open revealing large juicy clustered scarlet seed pearls in the center, flared red rind petals. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "pool.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "A low white and turquoise water park entrance building with pool blue tile, yellow inflatable ring on the roof, bright orange striped awning. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "pot.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "Two empty fluted terracotta pots nested together with thick round rims and a cute yellow decorative stripe. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "pots.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. A buff gardener in denim, each forearm covered by a giant inverted red terracotta flower pot like a boxing glove, one held high one low. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "potsrig.glb",
+    "origin": "rig_model",
+    "source": "pots"
+  },
+  {
+    "file": "prism.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "A luminous translucent turquoise triangular magic optical prism set in a bright gold triangular frame on tiny feet. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "pump.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2300,
+    "pbr": false,
+    "prompt": "Classic red fire hydrant with golden bolts and a big round blue cap. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "pumpkin.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. A big round heavy orange ridged pumpkin hanging from the end of a bent thick curved green stalk like a catapult. Side view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "pumpkinpro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. A big round heavy orange ridged pumpkin hanging from the end of a bent thick curved green stalk like a catapult. Side view. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "redbarn.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 16200,
+    "pbr": true,
+    "prompt": "One full American countryside barn. Tall red painted aged clapboard walls, cream X shaped wooden doors, galvanized steep gable roof, cupola and rustic loft window. White window frames. Flecks of peeling paint worn due to sunlight. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "redtower.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 14500,
+    "pbr": true,
+    "prompt": "One massive old American town water tower, elevated on four cross-braced dark iron legs, big enclosed circular cylindrical water tank painted ivory with faded red tile conical roof, external ladder and walkway, realistic metal and rivets. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "rocket.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "Striped yellow and scarlet conical festive party popper with spiral paper streamers on top. No text. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "roses.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 7900,
+    "pbr": true,
+    "prompt": "One rich deciduous flowing rose bush with many scarlet and pink roses in the foliage and separate leaves, wide and low spreading garden shrub. No vase no pot. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "run.glb",
+    "origin": "rig_model",
+    "source": "skater"
+  },
+  {
+    "file": "sack.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "Small round pale yellow paper sack of plant seeds tied tightly at neck with a red ribbon, stamped with a green leaf icon. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "saw.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. One large vertical circular burgundy thistle flower head with sharp radial blade petals like a red saw blade, side leaves. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "sawpro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. One large vertical circular burgundy thistle flower head with sharp radial blade petals like a red saw blade, side leaves. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "shears.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "An opened pair of chunky garden secateurs forming an X, with red rubber handles and two short steel blades. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "shield.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Huge burly garbage collector in torn red check sleeveless shirt jeans and orange baseball cap carrying a gigantic round silver garbage can lid as a shield with his left arm. Lid prominent to one side. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "shieldrig.glb",
+    "origin": "rig_model",
+    "source": "shield"
+  },
+  {
+    "file": "shop.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "One quirky small-town American vintage 1960s grocery corner store building with red and white striped fabric awning, mint walls and broad glazed blue windows and an oversize red tomato sign on the roof, blank signs. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "signboard.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 6000,
+    "pbr": true,
+    "prompt": "One rustic roadside wooden billboard standing on two timber posts, blank signage face painted a single flat very dark aged teal color with thick wide brown oak distressed frame and two small lamps above, horizontal proportions 2.4 to 1. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "skater.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 9000,
+    "pbr": false,
+    "prompt": "Full body of a goofy lavender zombie woman, 1980s roller disco aerobics instructor on four-wheel roller skates. Giant round lavender beehive curls in a coral sweatband, bulging mismatched white eyes with small black pupils, open goofy grin two big buck teeth, short teal and hot pink tracksuit with bright yellow waist pack, stubby legs and outstretched open hands. Standing upright, feet apart, arms out at 40 degrees from body for rigging. Clearly visible skates. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "ski.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Sunglasses, bright orange life jacket, leaning on a pair of long parallel pointed sky blue water skis, arms wide, spiky red hair. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "skirig.glb",
+    "origin": "rig_model",
+    "source": "ski"
+  },
+  {
+    "file": "slide.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "A giant criss-crossing spiral waterslide in vibrant cyan and sky blue, yellow support pillars, a red roofed lifeguard platform with steps, a thrilling cartoon water park attraction. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "spray.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "An icy blue garden spray bottle with a white trigger nozzle and a single big white snowflake on the front. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "spring.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. A spring-loaded acrobat in striped purple and white jersey jumping on a giant thick red spring coil instead of feet. Big stretchy zigzag silhouette. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "sprinkler.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 3200,
+    "pbr": false,
+    "prompt": "A garden lawn sprinkler with three branching metal arms on a little circular green and yellow foot, no water. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "stall.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "An elaborately decorated American flower festival parade float covered with huge exuberant marigold blooms, cheerful magenta ribbon and yellow flowers. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "sticky.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. A big crimson sundew cup leaf with bright pink finger-like tentacles tipped in dewy syrup, raised open hand silhouette. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "stickypro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. A big crimson sundew cup leaf with bright pink finger-like tentacles tipped in dewy syrup, raised open hand  Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "stilts.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. Lanky fruit picker in faded blue overalls with a broad straw hat precariously balancing on two extremely long wooden stilts, arms spread, has a very tall silhouette. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "store.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "One huge whimsical supermarket building shaped like a giant woven wicker basket with arched handle, gigantic apples inside basket on roof, mint storefront with glass doors at street level. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "sunbow.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 10500,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. One stunning fuchsia slingshot orchid. Two huge pink lily petals with white stripes flare up left and right forming the two forked prongs of a very wide U. A taut green vine stretched across between the two tips holds a single shiny luminous amber seed. Large smooth emerald leaves at the foot. Entire plant wide and short, perfect symmetrical shape. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "sycamore.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 17200,
+    "pbr": true,
+    "prompt": "Tall deciduous American sycamore tree, beautiful spreading branching silhouette, very realistic airy canopy with fine leaves and many naturally divided boughs. Mottled cream and grey bark, dark forest green leaves, summer. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "tape.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. A frantic female cashier with a topknot and red supermarket apron tangled in a HUGE curling ribbon of blank white receipt paper, shaped like a giant S. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "taperig.glb",
+    "origin": "rig_model",
+    "source": "tape"
+  },
+  {
+    "file": "tent.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "One grand retro orange red and white striped round big top circus marquee with golden flags, ring of lightbulbs around the rim. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "tentreal.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 11600,
+    "pbr": true,
+    "prompt": "Vintage big top carnival tent, red and cream panels of fabric, golden trims, tasseled valances and two peaks with glittering pennants. Isolated pavilion structure. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "toolbox.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "A metal red portable mechanic toolbox with shiny chrome latches a cream cross symbol and a broad dark handle on top. Closed. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "tower.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "A vintage American town water tower with four thin tall steel legs, giant ivory cylindrical barrel on top, large tulip-shaped scalloped red roof, yellow lights, spring festival. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "trap.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. A pair of large open red venus fly trap leaves with pointed interlocking lime green spines. Snapping vertical V silhouette. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "trappro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. A pair of large open red venus fly trap leaves with pointed interlocking lime green spines. Snapping vertical V  Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "tree.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One entire lush garden apple tree. Big round puffy clustered lobes of dense green foliage with few tiny red apples, bent forked wood trunk. Gorgeous lush lime green shapes. No roots or base. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "truck.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 9500,
+    "pbr": false,
+    "prompt": "One classic 1955 turquoise mint green pickup truck, old rounded front fenders and big open EMPTY cargo bed with wooden plank floor, chrome bumper, white roof, old rustic paint scratches, whitewall tires. Whole complete toy-like vintage vehicle. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "twine.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 7200,
+    "pbr": true,
+    "prompt": "An old thick coil of braided beige tan hemp rope with one frayed end, carefully coiled into a short cylindrical pile lying flat. Each strand visible, coarse tactile fibers, rigging for a vintage truck. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "vane.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. A single tall star-shaped white edelweiss blossom on a long thin stem, five pointed petals like a propeller. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "vanepro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. A single tall star-shaped white edelweiss blossom on a long thin stem, five pointed petals like a propeller. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "vine.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. An arch of green grapevine with an enormous upside down hanging bunch of purple grapes. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "vinepro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. An arch of green grapevine with an enormous upside down hanging bunch of purple grapes. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "water.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 2950,
+    "pbr": false,
+    "prompt": "A mint green watering can with a very long curved upward pointing spout and shiny golden watering rose. Single isolated colorful cartoon game inventory object with exaggerated outline, thick bevels and clean simplified shapes, front view. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "waterslide.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 15200,
+    "pbr": true,
+    "prompt": "A tall turquoise tubular spiral waterslide with open flume, chrome supports, white staircase and orange canopy on top, realistic water park equipment, complete structure. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "wheel.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 7100,
+    "pbr": false,
+    "prompt": "Large circular carnival Ferris Wheel, gold metal spokes, coral red gondolas and cyan support stand, strings of round lamps. Full structure from the front. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "whip.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 4200,
+    "pbr": false,
+    "prompt": "One compact collectible fantasy plant, ALL BOTANICAL, no face or creature components, growing from a squat fluted orange terracotta flowerpot, dense broad green leaves, a single bold silhouette. An elegant whip-like dark green coiled fern fiddlehead forming a single large spiral with a sweeping long tendril. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "whippro.glb",
+    "origin": "text_to_model",
+    "modelVersion": "v3.5-20261108",
+    "faceLimit": 13200,
+    "pbr": true,
+    "prompt": "Charming stylized sculpted plant, bold cartoon geometry with exquisitely realistic botanical materials, waxy satin leaf surfaces and delicate translucent gradients. NO FACE, NO ANIMAL. A single compact plant centered in a low round fluted warm orange terracotta flowerpot with rich black soil. An elegant whip-like dark green coiled fern fiddlehead forming a single large spiral with a sweeping long tendril. Dew beaded fine vein detail, subtle gold pollen dust. Natural vitality. Single incredibly detailed high-end realistic physically based 3D game asset for a cinematic game. Rich natural materials, realistic scale, real-world construction, tiny surface wear and occlusion detail, beautiful summer colors. Complete object without a ground plane. No people, no lettering."
+  },
+  {
+    "file": "wrench.glb",
+    "origin": "text_to_model",
+    "modelVersion": "Nexus-v2.0-20260801",
+    "faceLimit": 6500,
+    "pbr": false,
+    "prompt": "A full body comical shambling lavender zombie with small crooked pupils bulging from big yellow white eyes, a few buck teeth in a big silly open mouth, cartoony stylized blue purple skin, tattered colorful everyday clothes, chunky overlarge head, comical running action pose facing forward. The short blue mechanic lifting a giant silver T shaped wrench above his head with both arms. Yellow work boots. Single standalone original stylized 3D game asset. Charming chunky sculpted cartoon proportions, vivid painted color blocking with a few broad gradients and beautiful realistic materials. Readable bold geometric silhouette, sunny suburban garden comedy. No base, no ground, no lettering, no scenery."
+  },
+  {
+    "file": "wrenchrig.glb",
+    "origin": "rig_model",
+    "source": "wrench"
+  }
+]
