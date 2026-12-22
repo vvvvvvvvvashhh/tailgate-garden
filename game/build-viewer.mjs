@@ -9,7 +9,7 @@ const catalog = rows.map(row => row.slice(1,-1).split('","').map(s=>s.replaceAll
   .filter(row => row[4].endsWith('.glb')).map(row=>({
     scope:row[0],category:row[1],label:row[2],id:row[3],path:row[4],clips:Number(row[9]),size:Number(row[11])
   }))
-const sample='工程/models/coachrig.glb'
+const sample='game/models/coachrig.glb'
 const result = await build({
   absWorkingDir:root,entryPoints:['viewer.js'],format:'iife',target:'es2022',
   bundle:true,minify:true,write:false,define:{

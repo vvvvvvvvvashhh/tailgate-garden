@@ -9,7 +9,7 @@ PICKS=[
  ('draw',43,'最后一箭'),('wish',45,'雨过天晴'),('title',125,'回家')]
 def export(trial=False):
  root=OUT if not trial else Path('temp/tryout')
- stills=root/'剧照';stills.mkdir(parents=True,exist_ok=True)
+ stills=root/'stills';stills.mkdir(parents=True,exist_ok=True)
  if trial:
   for name in ['Tailgate_Garden_Poster.jpg','The_Last_Drop_OST.m4a','放映厅.html']:
    if (OUT/name).exists():shutil.copy(OUT/name,root/name)

@@ -7,7 +7,7 @@ from fractions import Fraction
 os.chdir(Path(__file__).resolve().parent)
 from audit import sheet,playlist
 HERE=Path.cwd()
-OUT=HERE.parent.parent/'宣传片'
+OUT=HERE.parent.parent/'trailer'
 PLATES=Path('build/hd')
 Path('build').mkdir(exist_ok=True)
 Path('temp').mkdir(exist_ok=True)

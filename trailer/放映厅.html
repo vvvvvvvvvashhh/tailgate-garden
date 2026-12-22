@@ -197,7 +197,7 @@ function time(t){const s=Math.floor(t/60);return pad(Math.floor(s/60))+':'+pad(s
 const cards=cuts.map(([f,img,title],i)=>{
  const card=document.createElement('button');
  card.className='still';
- card.innerHTML='<span class="frame"><img alt="" src="剧照/'+img+'"><span class="tick">'+time(f)+'</span></span><span class="caption"><b>'+pad(i+1)+'</b>'+title+'</span>';
+ card.innerHTML='<span class="frame"><img alt="" src="stills/'+img+'"><span class="tick">'+time(f)+'</span></span><span class="caption"><b>'+pad(i+1)+'</b>'+title+'</span>';
  card.onclick=()=>view==='stills'?openPhoto(i):play(f/60);
  reel.append(card);return card
 });
@@ -269,7 +269,7 @@ $('song').onclick=()=>{
 };
 function openPhoto(i){
  index=(i+cuts.length)%cuts.length;const [,img,title]=cuts[index];film.pause();
- $('print').src='剧照/'+img;$('source').href='剧照/'+img;$('print').alt=title;$('name').textContent=pad(index+1)+' '+title;
+ $('print').src='stills/'+img;$('source').href='stills/'+img;$('print').alt=title;$('name').textContent=pad(index+1)+' '+title;
  if(!photo.open)photo.showModal()
 }
 $('back').onclick=()=>openPhoto(index-1);$('next').onclick=()=>openPhoto(index+1);

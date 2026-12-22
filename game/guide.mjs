@@ -46,7 +46,7 @@ let buttons=[...document.querySelectorAll('button')],sections=[...document.query
 const show=i=>{sections.forEach((s,k)=>{s.hidden=i!==k;buttons[k].classList.toggle('on',k===i)});document.querySelector('#ink').hidden=i===6;window.scrollTo(0,0)};
 buttons.forEach((b,i)=>b.onclick=()=>{if(i===7){b.classList.toggle('on');b.textContent=document.body.classList.toggle('ink')?'恢复原色':'只看剪影'}else show(i)});show(0)
 </script></html>`;
-const filename='../车尾花园_设计/03_设计图鉴.html';
+const filename='../design/03_设计图鉴.html';
 writeFileSync(filename,pageHTML);
 await page.goto(pathToFileURL(path.resolve(filename)).href);
 for(let i=0;i<7;i++){

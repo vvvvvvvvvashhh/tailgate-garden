@@ -61,10 +61,10 @@ for (const [category,folder,manifest] of groups) {
       mode='Poly Haven CC0'
     }
     const candidate='compact/'+file.replace(/\.jpg$/,'.webp')
-    const compact=category!=='影片' && existsSync(candidate)?'工程/'+candidate:''
+    const compact=category!=='影片' && existsSync(candidate)?'game/'+candidate:''
     if (compact && isModel) packed++
     total+=bytes.length
-    rows.push([category,usage,name,id,'工程/'+path,mode,rec.source || (rec.kind==='re-export'?id:''),
+    rows.push([category,usage,name,id,'game/'+path,mode,rec.source || (rec.kind==='re-export'?id:''),
       ...counts,compact,bytes.length,createHash('sha256').update(bytes).digest('hex')])
   }
 }

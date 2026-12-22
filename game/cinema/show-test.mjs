@@ -2,12 +2,13 @@
 import {chromium} from 'playwright-core';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import path from 'node:path';
-import {readFileSync,writeFileSync} from 'node:fs';
+import {readFileSync,existsSync} from 'node:fs';
+import {byId} from './timeline.js';
 import assert from 'node:assert/strict';
 const here=fileURLToPath(new URL('.',import.meta.url));process.chdir(here);
 const trial=process.argv.includes('trial'),edge=process.argv.includes('edge'),playthrough=process.argv.includes('watch');
 const tag=(trial?'trial':'premiere')+(edge?'-edge':'');
-const file=path.resolve(trial?'temp/tryout':'../../宣传片','放映厅.html');
+const file=path.resolve(trial?'temp/tryout':'../../trailer','放映厅.html');
 const runner=edge?'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe':'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const browser=await chromium.launch({...(edge?{channel:'msedge'}:{executablePath:process.env.CHROME_PATH||runner}),headless:true,args:['--mute-audio','--force-color-profile=srgb','--disable-background-timer-throttling','--disable-renderer-backgrounding']});
 const page=await browser.newPage({viewport:{width:1500,height:950}});
@@ -83,7 +84,9 @@ try{
   await page.click('#storm');
   await page.waitForFunction(()=>{let v=document.querySelector('video');return v.currentTime>46.72&&v.currentTime<48&&!v.paused});
   const storm=await check('storm');assert.equal(storm.active,'08');
-  const data=JSON.parse(readFileSync('build/photo-index.json','utf8'));
+  // Downloaded films ship without the render cache. Chapter starts use 60 fps.
+  const chapters='dew swarm bristles kettle boost swell fiesta brake flood charge wish title'.split(' ');
+  const data=existsSync('build/photo-index.json') ? JSON.parse(readFileSync('build/photo-index.json','utf8')) : chapters.map(id=>[byId[id].start*2]);
   for(const i of [2,3,4,5,6,8,9,10,11]){
    await page.locator('.still').nth(i).click();
    await page.waitForFunction(when=>{const v=document.querySelector('video');return !v.paused&&!v.seeking&&v.currentTime>=when+.02&&v.currentTime<=when+1},data[i][0]/60);

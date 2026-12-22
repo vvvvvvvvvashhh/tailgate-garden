@@ -122,7 +122,7 @@ async function load(row){
     $('name').textContent=row.label
     $('category').textContent=row.scope+'　/　'+row.category+(clips.length?'　·　'+clips.length+' 段动画':'')
     $('detail').textContent=row.path+'　'+(bytes.byteLength/1e6).toFixed(2)+' MB'
-    $('note').textContent=row.file?'':'选择解压后的「工程」目录浏览全部模型，或直接拖入 GLB。文件只在本机读取。'
+    $('note').textContent=row.file?'':'选择解压后的「game」目录浏览全部模型，或直接拖入 GLB。文件只在本机读取。'
   }catch(e){
     if(current===generation)$('note').textContent='读取失败，请选择带内嵌贴图的 GLB。'+e.message.slice(0,110)
   }
@@ -162,10 +162,10 @@ function choose(files){
     const id=file.name.slice(0,-4)
     const options=catalog.filter(r=>r.id===id)
     const compact=path.includes('compact/')
-    const found=options.find(r=>path.endsWith(r.path.slice(3))) || options.find(r=>r.size===file.size) || options[0]
+    const found=options.find(r=>path.endsWith(r.path.split('/').slice(1).join('/'))) || options.find(r=>r.size===file.size) || options[0]
     rows.push({...found,id,file,path,scope:compact?'紧凑':found?.scope||'本地',label:found?.label||id,category:found?.category||'其他'})
   }
-  if(!rows.length){$('note').textContent='没有找到 GLB。请先解压，再选择「工程」目录。';return}
+  if(!rows.length){$('note').textContent='没有找到 GLB。请先解压，再选择「game」目录。';return}
   if(rows.some(r=>r.scope==='游戏'))browse(rows.filter(r=>r.scope!=='紧凑'))
   else browse(rows)
 }

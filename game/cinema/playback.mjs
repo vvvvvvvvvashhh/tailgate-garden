@@ -2,16 +2,17 @@
 // One local clip at a time, under default playback conditions and at normal speed.
 import {chromium} from 'playwright-core';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {writeFileSync} from 'node:fs';
+import {writeFileSync,mkdirSync} from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 const directory=fileURLToPath(new URL('.',import.meta.url));process.chdir(directory);
+mkdirSync('build',{recursive:true});
 const edge=process.argv.includes('edge');
 const browser=await chromium.launch({...(edge?{channel:'msedge'}:{executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe'}),
  headless:true,args:['--mute-audio','--force-color-profile=srgb','--disable-background-timer-throttling','--disable-renderer-backgrounding']});
 const page=await browser.newPage({viewport:{width:1520,height:900}});
 const log={version:browser.version(),runs:{}};
-const url=f=>pathToFileURL(path.resolve('../../宣传片',f)).href;
+const url=f=>pathToFileURL(path.resolve('../../trailer',f)).href;
 try{
  const trials=process.argv.slice(2).filter(i=>i!=='edge');
  for(const mode of trials.length?trials:['master','lite','storm']){

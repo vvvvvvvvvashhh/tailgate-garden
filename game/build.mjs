@@ -36,7 +36,7 @@ for(const id of Object.keys(models)){
 const preview=process.argv.includes('--preview'),dev=process.argv.includes('--dev');const compile=async()=>{
  const result=await build({entryPoints:[preview?'preview.js':'game.js'],write:false,minify:true,bundle:true,format:'iife',platform:'browser',target:'es2021',legalComments:'inline',define:{SURFACES:JSON.stringify(maps),LAB:String(dev),HAS_GLB:String(Object.keys(models).length>0),GLB_CONTENT:JSON.stringify(models)}});
  const src=result.outputFiles[0].text.replace(/<\/script/gi,'<\\/script');
- const proto=read('../车尾花园_设计/02_车尾界面.html');
+ const proto=read('../design/02_车尾界面.html');
  const icons=proto.slice(proto.indexOf('<svg id="truck"'),proto.indexOf('<div id="hit"'))+proto.slice(proto.indexOf('<button id="menu"'),proto.indexOf('<aside id="cover"'));
  const html=read('stage.html').replace('<!--HUD-->',()=>icons).replace('/*HUDSTYLE*/',()=>proto.slice(proto.indexOf('svg{overflow'),proto.indexOf('#aim{'))+proto.slice(proto.indexOf('#menu{'),proto.indexOf('#cover{'))).replace('/*STYLE*/',()=>read('style.css')+read('menu.css')+read('arcade.css')).replace('/*BUNDLE*/',()=>src).replace('<!--LICENSE-->',()=>'<!--\n'+['../LICENSE','../ASSETS-LICENSE.md','../THIRD_PARTY-LICENSES.txt'].map(read).join('\n\n')+'\n-->');
  const file=preview?'_preview.html':dev?'_test.html':process.argv.includes('--original')?'arcade/原图版.html':'../开始游戏.html';

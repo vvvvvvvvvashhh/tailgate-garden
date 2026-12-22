@@ -5,7 +5,7 @@ import path from 'node:path';
 import {districts,flora} from './catalog.js';
 import {roster} from './roster.js';
 import {decks} from './plan.js';
-const root='../实机画面';mkdirSync(root,{recursive:true});
+const root='../screenshots';mkdirSync(root,{recursive:true});
 const browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe'});
 const shots=[
  [100,0,['bell','bow','ice'],['shield','skater','cart','paper','mower']],

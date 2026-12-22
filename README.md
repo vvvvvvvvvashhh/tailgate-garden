@@ -1,86 +1,96 @@
-# 车尾花园 · Tailgate Garden
+# Tailgate Garden · 车尾花园
 
-作者　**[N1n3VASthR33H](https://github.com/vvvvvvvvvashhh)**
+**English** · [简体中文](README.zh-CN.md)　 /　 By **[N1n3VASthR33H](https://github.com/vvvvvvvvvashhh)**
 
-**坐进皮卡后斗，赶在日落前把最后一颗种子送回水塔。** 车会自己转弯，你来守住车尾。打掉购物车的轮子，试试让它横着扫倒一排追兵。
+**Get the last seed to the water tower before sunset.** The pickup drives itself. You defend the tailgate with three potted plants. Shoot a wheel off a shopping cart and watch it sweep a whole row of pursuers off the road.
 
-[下载完整工程 ZIP](https://github.com/vvvvvvvvvashhh/tailgate-garden/archive/refs/heads/main.zip)　·　[成品发布页](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases)　·　[查找 3D 模型](资产索引.csv)　·　[重拍宣传片](工程/cinema/README.md)　·　[游戏原声](工程/score.js)
+**[Play offline](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Play.zip)　·　[Trailer](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Cinema.zip)　·　[3D assets](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Assets.zip)　·　[Soundtrack](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Music.zip)　·　[Source ZIP](https://github.com/vvvvvvvvvashhh/tailgate-garden/archive/refs/heads/main.zip)**
 
-![《最后一滴露水》宣传片海报](宣传片/Tailgate_Garden_Poster.jpg)
+[![The Last Drop — cinematic poster](trailer/Tailgate_Garden_Poster.jpg)](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/tag/v1.0.0)
 
-**Tailgate Garden** is a first-person Three.js rail shooter. Defend a moving pickup truck with three potted plants. The game runs offline in desktop Chrome or Edge. The interface is in Chinese. To play from source, run the three commands below and open **开始游戏.html**. The source archive includes every model needed to build the game. Original code is MIT. Project media may be used, modified and shared non-commercially in this game and its derivatives with credit. See [asset terms](ASSETS-LICENSE.md).
+## First drive
 
-## 先开一局
+Tailgate Garden is a first-person rail shooter built with Three.js. Extract the **Play** ZIP and open **开始游戏.html** in desktop Chrome or Edge. It runs offline. The interface is in Simplified Chinese. For your first run, pick **闪电巡游**. Each of the six districts gives you a 35-second chase followed by a boss. **环镇长途** takes you through 18 stages with about an hour of combat.
 
-下载[完整工程](https://github.com/vvvvvvvvvashhh/tailgate-garden/archive/refs/heads/main.zip)，解压后按[下面的步骤](#在这个版本上接着做)构建，双击根目录的 **开始游戏.html**。如果手里已有 **Tailgate-Garden-Play.zip**，可以直接解压游玩。推荐启用硬件加速的桌面 Chrome 或 Edge，配合鼠标横屏游玩。只带走这一份 HTML 也能离线玩，不需要服务器、Tripo 账号或 API 密钥。
+The left plant collects dew, the middle one fires where you aim, and the right one automatically intercepts attacks. Swap plants at supply stops. Against a boss, break the two yellow rings before targeting the red one.
 
-- 第一次玩选「闪电巡游」。每个街区先追车 35 秒，再挑战首领。「环镇长途」有 18 段，基准战斗时间约一小时。补给站可以换盆。
-- 左盆持续收集花露，中盆由你瞄准，右盆自动迎击。按住左键开火，右键或空格震退，Q 修车，P 或 Esc 暂停，F 全屏。先打首领的黄环，再攻红环。
-- 存档跟随浏览器和本地路径。画面卡顿时切换「流畅」，设置中还能减轻车斗颠簸。
-
-| 晴天门廊 · 实机 | 月下水塔 · 实机 |
+| Input | Action |
 | --- | --- |
-| ![晴天街景](实机画面/1A.jpg) | ![月下水塔](实机画面/6B.jpg) |
+| Mouse + hold left button | Aim and fire |
+| Right button or Space | Repel enemies and clear incoming shots |
+| Q | Repair the truck |
+| Esc or P · F · M | Pause · Full screen · Mute |
 
-## 在这个版本上接着做
+Saves depend on the browser and file location. If the game stutters, switch to **流畅**. You can also turn down the truck’s camera shake.
 
-准备 Node.js 20 或更新版本。从仓库根目录运行以下命令，Windows PowerShell 遇到脚本限制时可用 `npm.cmd`。
+| Sunny Porches · Gameplay | Moonlit Water Tower · Gameplay |
+| --- | --- |
+| ![Sunny street](screenshots/1A.jpg) | ![Water tower at night](screenshots/6B.jpg) |
+
+## Downloads
+
+| Package | Contents | Size |
+| --- | --- | ---: |
+| [Play](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Play.zip) | Offline game, radio, 66-entry field guide and a 40-second gameplay video | 64.94 MB |
+| [Assets](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Assets.zip) | 192 Tripo source GLBs, 10 environment maps, catalog and offline viewer | 135.66 MB |
+| [Cinema](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Cinema.zip) | The Last Drop in 1080p60, a lighter 30 fps version, a 30-second boss cut, stills and a player | 390.01 MB |
+| [Music](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Music.zip) | Eight game tracks, standalone film score and final stereo mix | 55.22 MB |
+
+[Release notes](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/tag/v1.0.0) · [SHA-256](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/SHA256SUMS.txt)　The trailer uses separate staging, lighting and offline sampling. The screenshots above and the gameplay video in Play show the real-time game.
+
+## Build from source
+
+Use Node.js 20 or newer. From the root of the [source archive](https://github.com/vvvvvvvvvashhh/tailgate-garden/archive/refs/heads/main.zip), run the following commands. In Windows PowerShell you can use `npm.cmd`.
 
 ```sh
-cd 工程
+cd game
 npm ci
 npm run build
 ```
 
-根目录会生成 **开始游戏.html** 和 **兜风电台.html**。首次安装依赖要联网，游戏运行时无需联网。工程包含素材原件和紧凑版，不用先下载 Releases。修改游戏模型或路面贴图后，构建器会检测内容变化并回退到原件。安装带 WebP 编码的 FFmpeg 后执行 `npm run optimize` 可刷新紧凑版并重新打包。
+Open **开始游戏.html** for the game or **兜风电台.html** for the radio. Both appear in the repository root. Installation needs npm registry access. All game assets ship with the source, so building and playing require no Tripo credentials or separate asset download.
 
-| 想做什么 | 从这里开始 |
-| --- | --- |
-| 加追兵、调波次 | [追兵图鉴](工程/roster.js) · [街区与敌人牌组](工程/plan.js) · [战斗](工程/combat.js) · [首领攻击](工程/attacks.js) |
-| 改植物和道具 | [植物与道具表](工程/catalog.js) · [模型映射](工程/assets.js) · [车斗](工程/bed.js) · [第一人称机位](工程/cockpit.js) |
-| 改视效和声音 | [光照](工程/lighting.js) · [路面反射](工程/reflections.js) · [特效](工程/fx.js) · [乐谱](工程/score.js) · [音效](工程/foley.js) |
-| 理解整套设计 | [游戏结构](工程/游戏结构.md) · [设计准则](车尾花园_设计/01_设计准则.md) · [概念提案](车尾花园_美术提案) · [实机截图](实机画面) |
-| 重拍《最后一滴露水》 | [拍摄指南](工程/cinema/README.md) · [镜头表](工程/cinema/镜头表.md) · [角色表情](工程/cinema/expression.js) · [时间线](工程/cinema/timeline.js) |
+### Explore the models
 
-### 想先看模型或听原声
+Run `npm run viewer` and open **预览模型.html**. Choose the **game** folder to browse the library. Check **带动画** to see the 29 animated GLBs. You can also drop a single GLB onto the viewer. The prebuilt v1.0.0 Assets ZIP calls its model folder **工程**.
 
-完成安装后，在 `工程` 目录运行 `npm run viewer`，双击仓库根目录新生成的 **预览模型.html**。选择 **工程** 文件夹即可浏览全部源 GLB。按“带动画”可筛出 29 个文件。若要试听或导出配乐，运行 `npm run build` 后打开 **兜风电台.html**，或者安装 FFmpeg 后执行 `node album.mjs`，MP3 会写入 `工程/ost`。
+The [asset index](资产索引.csv) lists file IDs, paths, animation counts and SHA-256 hashes. Some characters have several variants. Keep the game and film directories separate to preserve same-name models.
 
-成品统一放在 [Releases](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases)。查找游戏请选择 **Play**，源素材和预览页选 **Assets**，宣传片及放映厅选 **Cinema**，游戏与影片原声选 **Music**。发布页尚未列出对应文件时，可以直接使用上面的源码和构建命令。
-
-### 如何找模型
-
-[资产索引](资产索引.csv) 可按中文名、用途、文件 ID 和动画剪辑数筛选。所有文件都在本机读取。有些名称对应不止一个版本，索引中的路径能区分原型、绑定版与影片版。
-
-| 资产目录 | 内容 | 大小 |
+| Directory | Contents | Size |
 | --- | --- | ---: |
-| [游戏原件](工程/models) · [Tripo 记录](工程/Tripo素材清单.json) | 152 个基础模型及 25 个绑定版本 | 69.50 MB |
-| [影片原件](工程/cinema/cast) · [Tripo 记录](工程/cinema/cast/来源.json) | 7 个新增模型及 8 个高精度重导出版本 | 59.96 MB |
-| [环境](工程/surfaces) | 2 张 HDR 和 8 张地表材质贴图 | 11.07 MB |
-| [紧凑版](工程/compact) | 108 个 GLB 和 8 张 WebP，来自以上原件 | 20.19 MB |
+| [game/models](game/models) · [Provenance](game/Tripo素材清单.json) | 152 base models and 25 rigged variants | 69.50 MB |
+| [game/cinema/cast](game/cinema/cast) · [Provenance](game/cinema/cast/来源.json) | 7 new models and 8 high-resolution re-exports | 59.96 MB |
+| [game/surfaces](game/surfaces) | 2 HDRs and 8 surface maps | 11.07 MB |
+| [game/compact](game/compact) | 108 derived GLBs and 8 WebPs | 20.19 MB |
 
-**192 份源 GLB 中有 29 份含动画。** 游戏和影片有同名文件，合并目录时请保留路径。素材压缩包内的原件与仓库相同。部分 GLB 用到 Meshopt，查看器需要支持相应扩展。体积按十进制计算。
+The game detects edits to source assets and falls back to the originals. To refresh the compact files, install FFmpeg with WebP support and run `npm run optimize`. Some GLBs require a viewer that supports Meshopt.
 
-### 开发与测试
+### Where to make changes
 
-在 `工程` 目录运行。浏览器测试默认寻找 Windows 常见安装路径，其他环境可把 `CHROME_PATH` 指向本机的 Chrome 或 Chromium 可执行文件。
-
-| 命令 | 用途 |
+| Area | Files |
 | --- | --- |
-| `npm run viewer` | 生成离线模型预览页，附带一个可播放的轮滑追兵示例 |
-| `npm run assets` | 重建资产索引，读取 GLB 元数据并计算 SHA-256 |
-| `npm test` | 构建并测试离线入口、射击、暂停和恢复 |
-| `npm run test:audio` | 检查合成曲目与音效 |
-| `npm run test:radio` | 在构建后检查电台切歌和播放 |
-| `npm run test:tour` | 生成开发版本并测试行程 |
-| `npm run trailer:still` | 用影片的三维片场渲染返家镜头的一帧 |
+| Pursuers and bosses | [roster.js](game/roster.js) · [plan.js](game/plan.js) · [combat.js](game/combat.js) · [attacks.js](game/attacks.js) |
+| Plants and truck bed | [catalog.js](game/catalog.js) · [assets.js](game/assets.js) · [bed.js](game/bed.js) · [cockpit.js](game/cockpit.js) |
+| Lighting, effects and sound | [lighting.js](game/lighting.js) · [reflections.js](game/reflections.js) · [fx.js](game/fx.js) · [score.js](game/score.js) · [foley.js](game/foley.js) |
+| Design and artwork | [Architecture](game/游戏结构.md) · [Design notes](design/01_设计准则.md) · [Concept art](concept-art) · [Screenshots](screenshots) |
+| The Last Drop | [Film guide](game/cinema/README.md) · [Shot list](game/cinema/镜头表.md) · [expression.js](game/cinema/expression.js) · [timeline.js](game/cinema/timeline.js) |
 
-影片使用独立的演出、布光和多重采样。实时游戏画面请看上面的两张截图或 Play 包中的 40 秒实机演示。想使用放映厅、播放三版影片或浏览剧照，请完整解压 Cinema 包。仓库不包含视频底片与构建缓存。
+### Tests and production tools
 
-## 授权
+Run these in `game/`. Browser tests default to Chrome on Windows. On other systems, set `CHROME_PATH` to your Chrome or Chromium executable.
 
-- [MIT](LICENSE) 适用于本项目的原创程序代码。
-- [项目素材许可](ASSETS-LICENSE.md) 允许在《车尾花园》及其衍生版本中非商业使用、修改和分享项目美术与音频，并注明来源。该许可同样适用于模型、动画和渲染成品。
-- [第三方内容](THIRD_PARTY.md) 保留各自的许可，包括 Poly Haven 的 CC0 环境资源。三维模型使用 Tripo 制作。
+| Command | Result |
+| --- | --- |
+| `npm run assets` | Refresh the asset index and checksums |
+| `npm test` | Build and check startup, shooting, pause and resume |
+| `npm run test:tour` | Simulate a campaign and checkpoint recovery |
+| `npm run test:audio` | Check the synthesizer and effects |
+| `npm run test:radio` | Check the radio after a build |
+| `npm run trailer:still` | Render a frame of the homecoming scene |
+| `node album.mjs` | Export MP3 tracks to `game/ost/` with FFmpeg |
 
-建议署名为「素材来自《车尾花园 · Tailgate Garden》，作者 N1n3VASthR33H。三维模型使用 Tripo 制作。[原项目](https://github.com/vvvvvvvvvashhh/tailgate-garden)」。
+## License and credit
+
+Original code is available under the [MIT License](LICENSE). You may use, modify and share project artwork, animation, models and audio **non-commercially within Tailgate Garden and its derivatives, with attribution**. See the [asset license](ASSETS-LICENSE.md) and [third-party notices](THIRD_PARTY.md). Poly Haven environment assets retain their CC0 terms.
+
+> Assets from [Tailgate Garden](https://github.com/vvvvvvvvvashhh/tailgate-garden) by N1n3VASthR33H. 3D models made with Tripo.
