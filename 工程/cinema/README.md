@@ -1,6 +1,6 @@
 # 用 Three.js 重拍 The Last Drop
 
-[镜头表](镜头表.md) · [成品下载](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Cinema.zip)
+[镜头表](镜头表.md) · [成品发布页](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases)
 
 第一次建议在仓库的 `工程` 目录运行 `npm ci`，再执行 `npm run trailer:still`。查看 `cinema/review/glance/home-033.jpg`，可先核对模型、灯光和浏览器的 WebGL 支持。片场使用本地回环地址与无头浏览器，无需连接 Tripo。默认寻找 Windows 上的 Chrome，其他环境请先设置 `CHROME_PATH` 为本机浏览器的可执行文件路径。
 

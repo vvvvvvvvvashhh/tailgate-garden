@@ -2,15 +2,15 @@
 
 **坐进皮卡后斗，赶在日落前把最后一颗种子送回水塔。** 车会自己转弯，你来守住车尾。打掉购物车的轮子，试试让它横着扫倒一排追兵。
 
-[下载离线游戏](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Play.zip)　·　[下载 3D 素材](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Assets.zip)　·　[宣传片和首领战](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Cinema.zip)　·　[游戏与影片原声](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/download/v1.0.0/Tailgate-Garden-Music.zip)
+[下载完整工程 ZIP](https://github.com/vvvvvvvvvashhh/tailgate-garden/archive/refs/heads/main.zip)　·　[成品发布页](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases)　·　[查找 3D 模型](资产索引.csv)　·　[重拍宣传片](工程/cinema/README.md)　·　[游戏原声](工程/score.js)
 
 ![《最后一滴露水》宣传片海报](宣传片/Tailgate_Garden_Poster.jpg)
 
-**Tailgate Garden** is a first-person Three.js rail shooter. Defend a moving pickup truck with three potted plants. The game runs offline in desktop Chrome or Edge. The interface is in Chinese. Extract the [Play ZIP](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases/tag/v1.0.0) and open **开始游戏.html**. To build from source, run the commands below. Original code is MIT. Project media may be used, modified and shared non-commercially in this game and its derivatives with credit. See [asset terms](ASSETS-LICENSE.md).
+**Tailgate Garden** is a first-person Three.js rail shooter. Defend a moving pickup truck with three potted plants. The game runs offline in desktop Chrome or Edge. The interface is in Chinese. To play from source, run the three commands below and open **开始游戏.html**. The source archive includes every model needed to build the game. Original code is MIT. Project media may be used, modified and shared non-commercially in this game and its derivatives with credit. See [asset terms](ASSETS-LICENSE.md).
 
 ## 先开一局
 
-在 [Releases](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases) 下载名字里带 **Play** 的压缩包，完整解压，双击 **开始游戏.html**。推荐启用硬件加速的桌面 Chrome 或 Edge，配合鼠标横屏游玩。只带走这一份 HTML 也能离线玩，不需要服务器、Tripo 账号或 API 密钥。
+下载[完整工程](https://github.com/vvvvvvvvvashhh/tailgate-garden/archive/refs/heads/main.zip)，解压后按[下面的步骤](#在这个版本上接着做)构建，双击根目录的 **开始游戏.html**。如果手里已有 **Tailgate-Garden-Play.zip**，可以直接解压游玩。推荐启用硬件加速的桌面 Chrome 或 Edge，配合鼠标横屏游玩。只带走这一份 HTML 也能离线玩，不需要服务器、Tripo 账号或 API 密钥。
 
 - 第一次玩选「闪电巡游」。每个街区先追车 35 秒，再挑战首领。「环镇长途」有 18 段，基准战斗时间约一小时。补给站可以换盆。
 - 左盆持续收集花露，中盆由你瞄准，右盆自动迎击。按住左键开火，右键或空格震退，Q 修车，P 或 Esc 暂停，F 全屏。先打首领的黄环，再攻红环。
@@ -40,9 +40,15 @@ npm run build
 | 理解整套设计 | [游戏结构](工程/游戏结构.md) · [设计准则](车尾花园_设计/01_设计准则.md) · [概念提案](车尾花园_美术提案) · [实机截图](实机画面) |
 | 重拍《最后一滴露水》 | [拍摄指南](工程/cinema/README.md) · [镜头表](工程/cinema/镜头表.md) · [角色表情](工程/cinema/expression.js) · [时间线](工程/cinema/timeline.js) |
 
+### 想先看模型或听原声
+
+完成安装后，在 `工程` 目录运行 `npm run viewer`，双击仓库根目录新生成的 **预览模型.html**。选择 **工程** 文件夹即可浏览全部源 GLB。按“带动画”可筛出 29 个文件。若要试听或导出配乐，运行 `npm run build` 后打开 **兜风电台.html**，或者安装 FFmpeg 后执行 `node album.mjs`，MP3 会写入 `工程/ost`。
+
+成品统一放在 [Releases](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases)。查找游戏请选择 **Play**，源素材和预览页选 **Assets**，宣传片及放映厅选 **Cinema**，游戏与影片原声选 **Music**。发布页尚未列出对应文件时，可以直接使用上面的源码和构建命令。
+
 ### 如何找模型
 
-[资产索引](资产索引.csv) 可按中文名、用途、文件 ID 和动画剪辑数筛选。Assets 包里可以双击 **预览模型.html**，选择解压后的 **工程** 目录，旋转模型或筛选带动画的版本。所有文件都在本机读取。有些名称对应不止一个版本，索引中的路径能区分原型、绑定版与影片版。
+[资产索引](资产索引.csv) 可按中文名、用途、文件 ID 和动画剪辑数筛选。所有文件都在本机读取。有些名称对应不止一个版本，索引中的路径能区分原型、绑定版与影片版。
 
 | 资产目录 | 内容 | 大小 |
 | --- | --- | ---: |
