@@ -1,5 +1,7 @@
 # 车尾花园 · Tailgate Garden
 
+作者　**[N1n3VASthR33H](https://github.com/vvvvvvvvvashhh)**
+
 **坐进皮卡后斗，赶在日落前把最后一颗种子送回水塔。** 车会自己转弯，你来守住车尾。打掉购物车的轮子，试试让它横着扫倒一排追兵。
 
 [下载完整工程 ZIP](https://github.com/vvvvvvvvvashhh/tailgate-garden/archive/refs/heads/main.zip)　·　[成品发布页](https://github.com/vvvvvvvvvashhh/tailgate-garden/releases)　·　[查找 3D 模型](资产索引.csv)　·　[重拍宣传片](工程/cinema/README.md)　·　[游戏原声](工程/score.js)
@@ -81,4 +83,4 @@ npm run build
 - [项目素材许可](ASSETS-LICENSE.md) 允许在《车尾花园》及其衍生版本中非商业使用、修改和分享项目美术与音频，并注明来源。该许可同样适用于模型、动画和渲染成品。
 - [第三方内容](THIRD_PARTY.md) 保留各自的许可，包括 Poly Haven 的 CC0 环境资源。三维模型使用 Tripo 制作。
 
-建议署名为「素材来自《车尾花园 · Tailgate Garden》，作者 vvvvvvvvvashhh。三维模型使用 Tripo 制作。[原项目](https://github.com/vvvvvvvvvashhh/tailgate-garden)」。
+建议署名为「素材来自《车尾花园 · Tailgate Garden》，作者 N1n3VASthR33H。三维模型使用 Tripo 制作。[原项目](https://github.com/vvvvvvvvvashhh/tailgate-garden)」。
